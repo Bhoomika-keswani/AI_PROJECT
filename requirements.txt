@@ -1,0 +1,7 @@
+streamlit
+groq
+joblib
+scikit-learn
+xgboost
+pandas
+numpy
